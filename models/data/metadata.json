@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24T10:00:01.953807+00:00",
+  "updated": "2026-11-25T10:00:05.420038+00:00",
   "timezone": "America/Vancouver",
   "depth_range": [
     0,
@@ -20,8 +20,8 @@
       "code": "turbidityntu"
     },
     "chlorophyll": {
-      "location": "YPVPP.F2",
-      "category": "FLNTU",
+      "location": "YPVPP.F1",
+      "category": "FLUOROMETER",
       "code": "chlorophyll"
     },
     "pressure": {
