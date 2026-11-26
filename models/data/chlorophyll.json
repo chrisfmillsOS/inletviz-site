@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-25T10:00:05.420038+00:00",
+  "updated": "2026-11-26T10:00:02.595548+00:00",
   "units": "mg/m\u00b3",
   "property": "chlorophyll",
-  "location": "YPVPP.F1",
+  "location": "YPVPP.F2",
   "heatmap": {
     "dates": [
       "2026-02-02T12:00:00",
